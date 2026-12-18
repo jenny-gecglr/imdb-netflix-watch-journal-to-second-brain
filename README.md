@@ -8,6 +8,8 @@
 
 It groups a Netflix viewing history into titles, confirms each title against a catalog from two sides, and writes Markdown tables and one HTML page. A title it cannot confirm goes to a review list for you instead of into the journal.
 
+**Needs:** Python 3. A free TMDB API key only for your own history; the sample needs no account and no key.
+
 ![The author's watch journal: a grid of posters sorted by IMDb rating](examples/journal_page.jpg)
 
 The author's own journal page, with over a thousand titles. It has extras of its own; the page this skill builds is simpler. Posters and title data: TMDB. This product uses the TMDB API but is not endorsed or certified by TMDB.
@@ -36,8 +38,6 @@ waiting for your check: 2
 |---|---|---|---|---|
 |  | Marigold Night Shift | 2026-01-11 | Marigold Night Shift (2009) | Marigold Night Shift (2016, film) |
 |  | Untitled Home Video | 2026-01-05 | none | not found |
-
-**Needs:** Python 3. A free TMDB API key only for your own history; the sample needs no account and no key.
 
 ![License: MIT](https://img.shields.io/badge/License-MIT-green.svg) ![Claude Code skill](https://img.shields.io/badge/Claude%20Code-skill-582377.svg) ![Language: Python](https://img.shields.io/badge/language-Python-1F3026.svg)
 
